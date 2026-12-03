@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "web-push": "3.6.7"
+  },
+  "name": "manna-web-pilot-candidate",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "bun --no-install dist/native-compiled.js",
+    "test": "bun test --timeout 30000 tests/*.test.mjs"
+  }
+}

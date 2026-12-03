@@ -1,0 +1,12 @@
+import fs from'node:fs';import{spawnSync}from'node:child_process';import{fileURLToPath}from'node:url';
+const dist=new URL('../dist/',import.meta.url);fs.mkdirSync(dist,{recursive:true});const entry=new URL('entry.ts',dist),compiled=new URL('native-compiled.js',dist),target=new URL('manna-function.ts',dist);
+fs.writeFileSync(entry,"import {handler,startBackgroundJobs} from '../src/server.ts';\nconst jobs=await startBackgroundJobs();const server=Bun.serve({port:Number(process.env.PORT||3000),fetch:handler,idleTimeout:30});const stop=async()=>{await jobs.stop();server.stop(true);process.exit(0)};process.once('SIGTERM',stop);process.once('SIGINT',stop);\n");
+const version=spawnSync(process.env.BUN_BINARY||'bun',['--version'],{encoding:'utf8'});if(version.stdout?.trim()!=='1.4.3')throw Error('Reviewed build requires Bun 1.4.3');
+const r=spawnSync(process.env.BUN_BINARY||'bun',['build',fileURLToPath(entry),'--target','bun','--minify','--define','import.meta.main=false','--outfile',fileURLToPath(compiled)],{encoding:'utf8'});if(r.error||r.status!==0)throw Error('Bun build failed: '+(r.error?.message||r.stderr));
+const js=fs.readFileSync(compiled,'utf8').replace(/^\/\/ @bun\r?\n/,'').replace(/(?<!\\)((?:\\\\)*)\\u([a-fA-F0-9]{4})/g,(all,pairs,hex)=>{const cp=parseInt(hex,16);return cp>=0xAC00&&cp<=0xD7A3?pairs+String.fromCharCode(cp):all;});
+fs.writeFileSync(compiled,js);
+const {createHash}=await import('node:crypto');
+const sha256=createHash('sha256').update(js).digest('hex');
+const release=JSON.parse(fs.readFileSync(new URL('../release.json',import.meta.url),'utf8'));
+if(sha256!==release.compiledSHA256)throw Error('Compiled source differs from reviewed release: '+sha256);
+console.log(JSON.stringify({sha256,bytes:Buffer.byteLength(js),runtime:'direct artifact; no code environment loader'}));

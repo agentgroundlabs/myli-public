@@ -1,0 +1,584 @@
+[
+  {
+    "scope": "production",
+    "name": "agent-base",
+    "version": "7.1.4",
+    "license": "MIT",
+    "integrity": "sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "asn1.js",
+    "version": "5.4.1",
+    "license": "MIT",
+    "integrity": "sha512-+I//4cYPccV8LdmBLiX8CYvf9Sp3vQsrqu2QNXRcrbiWvcx/UdlFiqUJJzxRQxgsZmvhXhn4cSKeSmoFjVdupA==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "bn.js",
+    "version": "4.12.5",
+    "license": "MIT",
+    "integrity": "sha512-3aRg6/JxfffFD+OlOjOFR3Vo79l39ooBTFucxx+MT3dhCtzn3EmiUPQo+6/OZuI2jbXi3YKgmiTFBgChQMwIRQ==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "buffer-equal-constant-time",
+    "version": "1.0.1",
+    "license": "BSD-3-Clause",
+    "integrity": "sha512-zRpUiDwd/xk6ADqPMATG8vc9VPrkck7T07OIx0gnjmJAnHnTVXNQG3vfvWNuiZIkwu9KrKdA1iJKfsfTVxE6NA==",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "debug",
+    "version": "4.4.3",
+    "license": "MIT",
+    "integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "ecdsa-sig-formatter",
+    "version": "1.0.11",
+    "license": "Apache-2.0",
+    "integrity": "sha512-nagl3RYrbNv6kQkeJIpt6NJZy8twLB/2vtz6yN9Z4vRKHN4/QZJIEbqohALSgwKdnksuY3k5Addp5lg8sVoVcQ==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "http_ece",
+    "version": "1.2.0",
+    "license": "MIT",
+    "integrity": "sha512-JrF8SSLVmcvc5NducxgyOrKXe3EsyHMgBFgSaIUGmArKe+rwr0uphRkRXvwiom3I+fpIfoItveHrfudL8/rxuA==",
+    "notices": [
+      "LICENSE"
+    ],
+    "noticeProvenance": {
+      "url": "https://raw.githubusercontent.com/martinthomson/encrypted-content-encoding/v1.2.0/LICENSE",
+      "sha256": "717363ac0c7f0883042868db171cfed1f4b423119249eac9bce5131291017ea8",
+      "retrievedAt": "2026-10-18T05:38:59Z",
+      "basis": "Exact upstream version tag; separately from npm tarball integrity"
+    }
+  },
+  {
+    "scope": "production",
+    "name": "https-proxy-agent",
+    "version": "7.0.6",
+    "license": "MIT",
+    "integrity": "sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "inherits",
+    "version": "2.0.4",
+    "license": "ISC",
+    "integrity": "sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "jwa",
+    "version": "2.0.1",
+    "license": "MIT",
+    "integrity": "sha512-hRF04fqJIP8Abbkq5NKGN0Bbr3JxlQ+qhZufXVr0DvujKy93ZCbXZMHDL4EOtodSbCWxOqR8MS1tXA5hwqCXDg==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "jws",
+    "version": "4.0.1",
+    "license": "MIT",
+    "integrity": "sha512-EKI/M/yqPncGUUh44xz0PxSidXFr/+r0pA70+gIYhjv+et7yxM+s29Y+VGDkovRofQem0fs7Uvf4+YmAdyRduA==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "minimalistic-assert",
+    "version": "1.0.1",
+    "license": "ISC",
+    "integrity": "sha512-UtJcAD4yEaGtjPezWuO9wC4nwUnVH/8/Im3yEHQP4b67cXlD/Qr9hdITCU1xDbSEXg2XKNaP8jsReV7vQd00/A==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "minimist",
+    "version": "1.2.8",
+    "license": "MIT",
+    "integrity": "sha512-2yyAR8qBkN3YuheJanUpWC5U3bb5osDywNB8RzDVlDwDHbocAJveqqj1u8+SVD7jkWT4yvsHCpWqqWqAxb0zCA==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "ms",
+    "version": "2.1.3",
+    "license": "MIT",
+    "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==",
+    "notices": [
+      "license.md"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "safe-buffer",
+    "version": "5.2.1",
+    "license": "MIT",
+    "integrity": "sha512-rp3So07KcdmmKbGvgaNxQSJr7bGVSVk5S9Eq1F+ppbRo70+YeaDxkw5Dd8NPN+GD6bjnYm2VuPuCXmpuYvmCXQ==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "safer-buffer",
+    "version": "2.1.2",
+    "license": "MIT",
+    "integrity": "sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "production",
+    "name": "web-push",
+    "version": "3.6.7",
+    "license": "MPL-2.0",
+    "integrity": "sha512-OpiIUe8cuGjrj3mMBFWY+e4MMIkW3SVT+7vEIjvD9kejGUypv8GPDf84JdPWskK8zMRIJ6xYGm+Kxr8YkPyA0A==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "@asamuzakjp/css-color",
+    "version": "3.2.0",
+    "license": "MIT",
+    "integrity": "sha512-K1A6z8tS3XsmCMM86xoWdn7Fkdn9m6RSVtocUrJYIwZnFVkng/PvkEoWtOWmP+Scc6saYWHWZYbndEEXxl24jw==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "@csstools/color-helpers",
+    "version": "5.1.0",
+    "license": "MIT-0",
+    "integrity": "sha512-S11EXWJyy0Mz5SYvRmY8nJYTFFd1LCNV+7cXyAgQtOOuzb4EsgfqDufL+9esx72/eLhsRdGZwaldu/h+E4t4BA==",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "@csstools/css-calc",
+    "version": "2.1.4",
+    "license": "MIT",
+    "integrity": "sha512-3N8oaj+0juUw/1H3YwmDDJXCgTB1gKU6Hc/bB502u9zR0q2vd786XJH9QfrKIEgFlZmhZiq6epXl4rHqhzsIgQ==",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "@csstools/css-color-parser",
+    "version": "3.1.0",
+    "license": "MIT",
+    "integrity": "sha512-nbtKwh3a6xNVIp/VRuXV64yTKnb1IjTAEEh3irzS+HkKjAOYLTGNb9pmVNntZ8iVBHcWDA2Dof0QtPgFI1BaTA==",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "@csstools/css-parser-algorithms",
+    "version": "3.0.5",
+    "license": "MIT",
+    "integrity": "sha512-DaDeUkXZKjdGhgYaHNJTV9pV7Y9B3b644jCLs9Upc3VeNGg6LWARAT6O+Q+/COo+2gg/bM5rhpMAtf70WqfBdQ==",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "@csstools/css-tokenizer",
+    "version": "3.0.4",
+    "license": "MIT",
+    "integrity": "sha512-Vd/9EVDiu6PPJt9yAh6roZP6El1xHrdvIVGjyBsHR0RYwNHgL7FJPyIIW4fANJNG6FtyZfvlRPpFI4ZM/lubvw==",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "@electric-sql/pglite",
+    "version": "0.5.8",
+    "license": "Apache-2.0",
+    "integrity": "sha512-n9tsbUOhwx2epK1V0ZG9Ar4SHWUju04dhmzZXiSBXwBoleOvIfals33NAaWgagQVAL4Rbvx/Ptsu3P+pA09f6Q==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "agent-base",
+    "version": "7.1.4",
+    "license": "MIT",
+    "integrity": "sha512-MnA+YT8fwfJPgBx3m60MNqakm30XOkyIoH1y6huTQvC0PwZG7ki8NacLBcrPbNoo8vEZy7Jpuk7+jMO+CUovTQ==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "cssstyle",
+    "version": "4.6.0",
+    "license": "MIT",
+    "integrity": "sha512-2z+rWdzbbSZv6/rhtvzvqeZQHrBaqgogqt85sqFNbabZOuFbCVFb8kPeEtZjiKkbrm395irpNKiYeFeLiQnFPg==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "data-urls",
+    "version": "5.0.0",
+    "license": "MIT",
+    "integrity": "sha512-ZYP5VBHshaDAiVZxjbRVcFJpc+4xGgT0bK3vzy1HLN8jTO975HEbuYzZJcHoQEY5K1a0z8YayJkyVETa08eNTg==",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "debug",
+    "version": "4.4.3",
+    "license": "MIT",
+    "integrity": "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "decimal.js",
+    "version": "10.6.0",
+    "license": "MIT",
+    "integrity": "sha512-YpgQiITW3JXGntzdUmyUR1V812Hn8T1YVXhCu+wO3OpS4eU9l4YdD3qjyiKdV6mvV29zapkMeD390UVEf2lkUg==",
+    "notices": [
+      "LICENCE.md"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "entities",
+    "version": "6.0.1",
+    "license": "BSD-2-Clause",
+    "integrity": "sha512-aN97NXWF6AWBTahfVOIrB/NShkzi5H7F9r1s9mD3cDj4Ko5f2qhhVoYMibXF7GlLveb/D2ioWay8lxI97Ven3g==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "html-encoding-sniffer",
+    "version": "4.0.0",
+    "license": "MIT",
+    "integrity": "sha512-Y22oTqIU4uuPgEemfz7NDJz6OeKf12Lsu+QC+s3BVpda64lTiMYCyGwg5ki4vFxkMwQdeZDl2adZoqUgdFuTgQ==",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "http-proxy-agent",
+    "version": "7.0.2",
+    "license": "MIT",
+    "integrity": "sha512-T1gkAiYYDWYx3V5Bmyu7HcfcvL7mUrTWiM6yOfa3PIphViJ/gFPbvidQ+veqSOHci/PxBcDabeUNCzpOODJZig==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "https-proxy-agent",
+    "version": "7.0.6",
+    "license": "MIT",
+    "integrity": "sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "iconv-lite",
+    "version": "0.6.3",
+    "license": "MIT",
+    "integrity": "sha512-4fCk79wshMdzMp2rH06qWrJE4iolqLhCUH+OiuIgU++RB0+94NlDL81atO7GX55uUKueo0txHNtvEyI6D7WdMw==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "is-potential-custom-element-name",
+    "version": "1.0.1",
+    "license": "MIT",
+    "integrity": "sha512-bCYeRA2rVibKZd+s2625gGnGF/t7DSqDs4dP7CrLA1m7jKWz6pps0LpYLJN8Q64HtmPKJ1hrN3nzPNKFEKOUiQ==",
+    "notices": [
+      "LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "jsdom",
+    "version": "26.1.0",
+    "license": "MIT",
+    "integrity": "sha512-Cvc9WUhxSMEo4McES3P7oK3QaXldCfNWp7pl2NNeiIFlCoLr3kfq9kb1fxftiwk1FLV7CvpvDfonxtzUDeSOPg==",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "lru-cache",
+    "version": "10.4.3",
+    "license": "ISC",
+    "integrity": "sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "ms",
+    "version": "2.1.3",
+    "license": "MIT",
+    "integrity": "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==",
+    "notices": [
+      "license.md"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "nwsapi",
+    "version": "2.2.28",
+    "license": "MIT",
+    "integrity": "sha512-IlVB7OS7qrOsVYlpnFIkETjMwT9jwvmocJmmM+GZU/PAB3uGi9Ezd7vcWhWBUnSc0ya4ppmQITOyP1ez9gg8cg==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "parse5",
+    "version": "7.3.0",
+    "license": "MIT",
+    "integrity": "sha512-IInvU7fabl34qmi9gY8XOVxhYyMyuH2xUNpb2q8/Y+7552KlejkRvqvD19nMoUW/uQGGbqNpA6Tufu5FL5BZgw==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "punycode",
+    "version": "2.3.1",
+    "license": "MIT",
+    "integrity": "sha512-vYt7UD1U9Wg6138shLtLOvdAu+8DsC/ilFtEVHcH+wydcSpNE20AfSOduf6MkRFahL5FY7X1oU7nKVZFtfq8Fg==",
+    "notices": [
+      "LICENSE-MIT.txt"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "rrweb-cssom",
+    "version": "0.8.0",
+    "license": "MIT",
+    "integrity": "sha512-guoltQEx+9aMf2gDZ0s62EcV8lsXR+0w8915TC3ITdn2YueuNjdAYh/levpU9nFaoChh9RUS5ZdQMrKfVEN9tw==",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "safer-buffer",
+    "version": "2.1.2",
+    "license": "MIT",
+    "integrity": "sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "saxes",
+    "version": "6.0.0",
+    "license": "ISC",
+    "integrity": "sha512-xAg7SOnEhrm5zI3puOOKyy1OMcMlIJZYNJY7xLBwSze0UjhPLnWfj2GF2EpT0jmzaJKIWKHLsaSSajf35bcYnA==",
+    "notices": [
+      "LICENSE"
+    ],
+    "noticeProvenance": {
+      "url": "https://raw.githubusercontent.com/lddubeau/saxes/v6.0.0/LICENSE",
+      "sha256": "0fac2374380621b22e6b50451057721a9c52935b02d16d106a9f04897f061d0e",
+      "retrievedAt": "2026-10-18T05:38:59Z",
+      "basis": "Exact upstream version tag; separately from npm tarball integrity"
+    }
+  },
+  {
+    "scope": "test-only",
+    "name": "symbol-tree",
+    "version": "3.2.4",
+    "license": "MIT",
+    "integrity": "sha512-9QNk5KwDF+Bvz+PyObkmSYjI5ksVUYtjW7AU22r2NKcfLJcXp96hkDWU3+XndOsUb+AQ9QhfzfCT2O+CNWT5Tw==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "tldts",
+    "version": "6.1.86",
+    "license": "MIT",
+    "integrity": "sha512-WMi/OQ2axVTf/ykqCQgXiIct+mSQDFdH2fkwhPwgEwvJ1kSzZRiinb0zF2Xb8u4+OqPChmyI6MEu4EezNJz+FQ==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "tldts-core",
+    "version": "6.1.86",
+    "license": "MIT",
+    "integrity": "sha512-Je6p7pkk+KMzMv2XXKmAE3McmolOQFdxkKw0R8EYNr7sELW46JqnNeTX8ybPiQgvg1ymCoF8LXs5fzFaZvJPTA==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "tough-cookie",
+    "version": "5.1.2",
+    "license": "BSD-3-Clause",
+    "integrity": "sha512-FVDYdxtnj0G6Qm/DhNPSb8Ju59ULcup3tuJxkFb5K8Bv2pUXILbf0xZWU8PX8Ov19OXljbUyveOFwRMwkXzO+A==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "tr46",
+    "version": "5.1.1",
+    "license": "MIT",
+    "integrity": "sha512-hdF5ZgjTqgAntKkklYw0R03MG2x/bSzTtkxmIRw/sTNV8YXsCJ1tfLAX23lhxhHJlEf3CRCOCGGWw3vI3GaSPw==",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "w3c-xmlserializer",
+    "version": "5.0.0",
+    "license": "MIT",
+    "integrity": "sha512-o8qghlI8NZHU1lLPrpi2+Uq7abh4GGPpYANlalzWxyWteJOCsr/P+oPBA49TOLu5FTZO4d3F9MnWJfiMo4BkmA==",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "webidl-conversions",
+    "version": "7.0.0",
+    "license": "BSD-2-Clause",
+    "integrity": "sha512-VwddBukDzu71offAQR975unBIGqfKZpM+8ZX6ySk8nYhVoo5CYaZyzt3YBvYtRtO+aoGlqxPg/B87NGVZ/fu6g==",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "whatwg-encoding",
+    "version": "3.1.1",
+    "license": "MIT",
+    "integrity": "sha512-6qN4hJdMwfYBtE3YBTTHhoeuUrDBPZmbQaxWAqSALV/MeEnR5z1xd8UKud2RAkFoPkmB+hli1TZSnyi84xz1vQ==",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "whatwg-mimetype",
+    "version": "4.0.0",
+    "license": "MIT",
+    "integrity": "sha512-QaKxh0eNIi2mE9p2vEdzfagOKHCcj1pJ56EEHGQOVxp8r9/iszLUUV7v89x9O1p/T+NlTM5W7jW6+cz4Fq1YVg==",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "whatwg-url",
+    "version": "14.2.0",
+    "license": "MIT",
+    "integrity": "sha512-De72GdQZzNTUBBChsXueQUnPKDkg/5A5zp7pFDuQAj5UFoENpiACU0wlCvzpAGnTkj++ihpKwKyYewn/XNUbKw==",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "ws",
+    "version": "8.22.0",
+    "license": "MIT",
+    "integrity": "sha512-Ydggc987+RO0AnWtZ/7Wq9FtNvcrL1b/RO0ud9mWjUPgDrsAAwQSF51sm2hm1XofbU/4jkpGEsLFsZZxU+1DOg==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "xml-name-validator",
+    "version": "5.0.0",
+    "license": "Apache-2.0",
+    "integrity": "sha512-EvGK8EJ3DhaHfbRlETOWAS5pO9MZITeauHKJyb8wyajUfQUenkIg2MvLDTZ4T/TgIcm3HU0TFBgWWboAZ30UHg==",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  },
+  {
+    "scope": "test-only",
+    "name": "xmlchars",
+    "version": "2.2.0",
+    "license": "MIT",
+    "integrity": "sha512-JZnDKK8B0RCDw84FNdDAIpZK+JuJw+s7Lz8nksI7SIuU3UXJJslUthsi+uWBUYOwPFwW7W7PRLRfUKpxjtjFCw==",
+    "notices": [
+      "LICENSE"
+    ]
+  }
+]
